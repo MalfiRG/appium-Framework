@@ -40,9 +40,9 @@
   },
   "dependencies": {
     "@appium/opencv": "^2.0.10",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "lru-cache": "7.18.3",
-    "sharp": "0.32.1",
+    "sharp": "0.32.6",
     "source-map-support": "0.5.21"
   },
   "peerDependencies": {
